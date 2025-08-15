@@ -1,0 +1,12 @@
+.result-tab {
+  padding: 20px;
+  min-height: 400px;
+  background: #f8f9fa;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .result-tab {
+    padding: 10px;
+  }
+}

@@ -1,0 +1,9 @@
+.form-title {
+  color: #333;
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 24px;
+  text-align: center;
+  border-bottom: 2px solid #e1e5e9;
+  padding-bottom: 12px;
+}
